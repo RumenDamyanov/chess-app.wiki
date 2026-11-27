@@ -1,6 +1,6 @@
 # chess-app
 
-A desktop window for the chess engines already built. Open the app. You do not open a browser tab.
+A desktop chess program. The Rust engine is the default. A JavaScript engine is included as well. Both run inside the app.
 
 - [How to play](How-to-play)
 - [Engines](Engines)
